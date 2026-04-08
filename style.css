@@ -1,0 +1,266 @@
+/* ── Variables ─────────────────────────────────────────── */
+:root {
+  --black: #121212;
+  --light-grey: lightgrey;
+  --indian-red: #e43f5a;
+  --white: white;
+  --pale-blue: #edf2fa;
+  --smoky-blue: #bfc8d9;
+  --silver: #d7dae0;
+  --off-white: #f8fbff;
+}
+
+/* ── Reset / Base ──────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  font-family: sans-serif;
+}
+
+body {
+  color: #1b1b2f;
+  background-color: var(--white);
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 32px;
+  min-height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+h1 {
+  color: var(--black);
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 74px;
+  font-weight: 700;
+  line-height: 88px;
+}
+
+p {
+  margin-top: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Typography helpers ────────────────────────────────── */
+.hero-span {
+  color: var(--indian-red);
+  font-family: Poppins, sans-serif;
+  display: inline-block;
+}
+
+/* ── Buttons ───────────────────────────────────────────── */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-family: Poppins, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn-primary {
+  background-color: var(--indian-red);
+  color: var(--white);
+}
+
+/* ── Navbar ────────────────────────────────────────────── */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--white);
+  border-bottom: 1px solid var(--silver);
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-logo {
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--black);
+  white-space: nowrap;
+}
+
+.nav-logo span {
+  color: var(--indian-red);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  flex: 1;
+}
+
+.nav-links a {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--black);
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--indian-red);
+}
+
+.navbar .btn {
+  margin-left: auto;
+  white-space: nowrap;
+  padding: 10px 22px;
+  font-size: 14px;
+}
+
+/* ── Hero ──────────────────────────────────────────────── */
+.hero {
+  background-color: var(--pale-blue);
+  min-height: calc(100vh - 68px);
+  display: flex;
+  align-items: center;
+  padding: 80px 32px;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 620px;
+}
+
+.hero-content h1 {
+  margin-bottom: 24px;
+}
+
+.hero-sub {
+  font-size: 18px;
+  line-height: 28px;
+  color: #444;
+  margin-bottom: 36px;
+}
+
+.hero-sub strong {
+  color: var(--black);
+  font-weight: 600;
+}
+
+.hero-actions {
+  margin-bottom: 40px;
+}
+
+/* Avatar group */
+.hero-logos {
+  display: flex;
+  gap: -8px;
+}
+
+.avatar {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--white);
+  margin-right: -10px;
+  background-color: var(--smoky-blue);
+}
+
+.avatar-1 { background-color: #a8c0e8; }
+.avatar-2 { background-color: #f4a261; }
+.avatar-3 { background-color: #2ec4b6; }
+
+/* Hero visual / decorative shapes */
+.hero-visual {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 340px;
+}
+
+.hero-shape {
+  position: absolute;
+  border-radius: 50%;
+  background-color: var(--black);
+}
+
+.shape-lg {
+  width: 220px;
+  height: 220px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+
+.shape-sm {
+  width: 100px;
+  height: 100px;
+  top: 20%;
+  right: 10%;
+  border-radius: 50%;
+  background-color: var(--silver);
+}
+
+/* ── Responsive ────────────────────────────────────────── */
+@media (max-width: 900px) {
+  h1 {
+    font-size: 48px;
+    line-height: 58px;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 60px 24px;
+    min-height: auto;
+  }
+
+  .hero-visual {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 38px;
+    line-height: 44px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
